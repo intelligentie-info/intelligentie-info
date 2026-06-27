@@ -1,16 +1,21 @@
-## Hi there 👋
+# Intelligentie.info
 
-<!--
-**intelligentie-info/intelligentie-info** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Intelligentie.info is a Dutch knowledge platform for intelligence, IQ, EQ and mental performance.
 
-Here are some ideas to get you started:
+We publish accessible articles and online self-tests about topics such as IQ, EQ, focus, burnout, ADHD, autism and cognitive performance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our goal is to help people better understand how they think, learn, work and perform.
+
+## Topics
+
+* Intelligence and IQ
+* Emotional intelligence
+* Focus and concentration
+* Burnout and stress
+* ADHD and autism
+* Cognitive performance
+* Personal insight
+
+## Website
+
+Visit: https://intelligentie.info
